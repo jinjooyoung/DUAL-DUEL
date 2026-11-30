@@ -174,16 +174,18 @@ public class BattleManager : MonoBehaviour
     /// </summary>
     private Vector3 GetEntityWorldPosition(CombatEntityStats entity)
     {
+        Vector3 d = new Vector3(3, 0, 0);
+
         if (entity == playerStats)
         {
             return playerTransform != null
-                ? playerTransform.position + Vector3.down * 2.0f
+                ? playerTransform.position + d
                 : new Vector3(-5f, 0f, 0f); // Fallback 기본 좌표
         }
         else
         {
             return monsterTransform != null
-                ? monsterTransform.position + Vector3.down * 2.0f
+                ? monsterTransform.position - d
                 : new Vector3(5f, 0f, 0f);  // Fallback 기본 좌표
         }
     }
