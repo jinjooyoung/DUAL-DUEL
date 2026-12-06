@@ -46,6 +46,8 @@ public class DialogueManager : MonoBehaviour
 
     [Header("연출")]
     [SerializeField] private float charsPerSecond = 30f;
+    [Tooltip("타이핑 음성")]
+    [SerializeField] private DialogueVoice voice;
     [Tooltip("HUD/팝업(100) 위, CRT 스캔라인(200) 아래")]
     [SerializeField] private int sortingOrder = 195;
     [Tooltip("켜면 카메라와 상관없이 화면 맨 위에 그림 (대사창이 안 보일 때. 대신 CRT 스캔라인이 위에 안 덮임)")]
@@ -86,6 +88,7 @@ public class DialogueManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
 
         if (dialogueRoot != null) dialogueRoot.SetActive(false);
+        if (voice == null) voice = GetComponent<DialogueVoice>();
         if (dialogueTable == null) Debug.LogError("[Dialogue] 대사 테이블(DialogueTable)이 연결되지 않았습니다.");
         CachePortraits();
         AttachCamera();
@@ -223,7 +226,7 @@ public class DialogueManager : MonoBehaviour
         LineAction?.Invoke(action, line);
     }
 
-    // 한 글자씩 표시 (timeScale 무시)
+    // 한 글자씩 표시 (timeScale 무시). 새로 보인 글자가 있으면 음성 재생
     private IEnumerator Type()
     {
         isTyping = true;
@@ -231,9 +234,17 @@ public class DialogueManager : MonoBehaviour
         {
             bodyText.ForceMeshUpdate();
             int total = bodyText.textInfo.characterCount;
+            int visible = 0;
+            if (voice != null) voice.ResetLine();
             for (float shown = 0f; shown < total; shown += Time.unscaledDeltaTime * charsPerSecond)
             {
-                bodyText.maxVisibleCharacters = (int)shown;
+                int now = (int)shown;
+                if (now > visible)
+                {
+                    if (voice != null) voice.OnCharsRevealed(bodyText, visible, now);
+                    visible = now;
+                }
+                bodyText.maxVisibleCharacters = now;
                 yield return null;
             }
         }
@@ -266,6 +277,7 @@ public class DialogueManager : MonoBehaviour
         if (routine != null) StopCoroutine(routine);
         routine = null;
         isOpen = isTyping = false;
+        if (voice != null) voice.Stop();
         current = null;
         onFinished = null;
         if (dialogueRoot != null) dialogueRoot.SetActive(false);

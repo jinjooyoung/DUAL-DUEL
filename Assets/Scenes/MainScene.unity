@@ -998,10 +998,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7059114346852808390, guid: 21773099130b29240aace11825c14977, type: 3}
-      propertyPath: dialogueTable
-      value: 
-      objectReference: {fileID: 11400000, guid: eb4a5b0c5dfa2d74aa93b13a7c74dd82, type: 2}
     - target: {fileID: 9130677775257052411, guid: 21773099130b29240aace11825c14977, type: 3}
       propertyPath: m_Name
       value: DialogueManager
@@ -1739,7 +1735,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!223 &1294903575
 Canvas:
   m_ObjectHideFlags: 0

@@ -628,6 +628,8 @@ GameObject:
   - component: {fileID: 222581089369436313}
   - component: {fileID: 6942778690819746193}
   - component: {fileID: 7059114346852808390}
+  - component: {fileID: 4340759168645134944}
+  - component: {fileID: 2386325168037706208}
   m_Layer: 5
   m_Name: DialogueManager
   m_TagString: Untagged
@@ -738,6 +740,128 @@ MonoBehaviour:
   bodyText: {fileID: 5965840759715119768}
   nextMark: {fileID: 1847648565703499723}
   charsPerSecond: 30
+  voice: {fileID: 0}
   sortingOrder: 195
   forceOverlay: 0
   portraitSprites: []
+--- !u!82 &4340759168645134944
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9130677775257052411}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &2386325168037706208
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9130677775257052411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d72354bf002064b49b7d2fd30cad5526, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueVoice
+  aSound: {fileID: 8300000, guid: ea100732e67448baa1a2acb4d2a4de3a, type: 3}
+  eSound: {fileID: 8300000, guid: 1eda992b1dae445db2894fa5c81eea4e, type: 3}
+  iSound: {fileID: 8300000, guid: 7203cff04b34403a9e3a616eaabd0b32, type: 3}
+  oSound: {fileID: 8300000, guid: 7371a5216a8e4480b3aa526ea26133a1, type: 3}
+  uSound: {fileID: 8300000, guid: fca823e7772c435cac8dc9e08d7191da, type: 3}
+  defaultSound: {fileID: 8300000, guid: 37ae186dd9f3411b8db3fac797b26b0c, type: 3}
+  voiceEnabled: 1
+  pitch: 1.5
+  pitchJitter: 0
+  volume: 0.3
+  playEveryNChars: 2
+  minInterval: 0.05
