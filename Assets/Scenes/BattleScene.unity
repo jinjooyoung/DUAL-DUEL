@@ -2221,7 +2221,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 1, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.5, y: 1.5, z: 1.5}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -5897,10 +5897,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1023982005}
     m_Modifications:
-    - target: {fileID: 816185329959473617, guid: d5923122587002f408876867733c1d6e, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 69b283a10347a354db97bff1f9628832, type: 3}
     - target: {fileID: 4936356389738685825, guid: d5923122587002f408876867733c1d6e, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -5989,22 +5985,6 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8609317632919207645, guid: d5923122587002f408876867733c1d6e, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 3912ff58e8854c64689defe2f3890bc2, type: 3}
-    - target: {fileID: 8969449175541071607, guid: d5923122587002f408876867733c1d6e, type: 3}
-      propertyPath: hitSprite
-      value: 
-      objectReference: {fileID: 21300000, guid: b6d6eaeff3728da4b97697744dd1d43a, type: 3}
-    - target: {fileID: 8969449175541071607, guid: d5923122587002f408876867733c1d6e, type: 3}
-      propertyPath: attackSprite
-      value: 
-      objectReference: {fileID: 21300000, guid: b22268f3c300f854aacb3b24762ecdaa, type: 3}
-    - target: {fileID: 8969449175541071607, guid: d5923122587002f408876867733c1d6e, type: 3}
-      propertyPath: defaultSprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 69b283a10347a354db97bff1f9628832, type: 3}
     - target: {fileID: 9077986452027385656, guid: d5923122587002f408876867733c1d6e, type: 3}
       propertyPath: m_Name
       value: CharacterUITemplate
@@ -6115,18 +6095,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1023982005}
     m_Modifications:
-    - target: {fileID: 1592707212717539189, guid: 75c6a256b7af8f249afeed9bf689f7aa, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 220
-      objectReference: {fileID: 0}
-    - target: {fileID: 1592707212717539189, guid: 75c6a256b7af8f249afeed9bf689f7aa, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 220
-      objectReference: {fileID: 0}
-    - target: {fileID: 2980735438698142202, guid: 75c6a256b7af8f249afeed9bf689f7aa, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 3912ff58e8854c64689defe2f3890bc2, type: 3}
     - target: {fileID: 3399362706861214580, guid: 75c6a256b7af8f249afeed9bf689f7aa, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -6135,22 +6103,6 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4642420183813526884, guid: 75c6a256b7af8f249afeed9bf689f7aa, type: 3}
-      propertyPath: hitSprite
-      value: 
-      objectReference: {fileID: 21300000, guid: e546fe6e6530dd04787d2edef100202f, type: 3}
-    - target: {fileID: 4642420183813526884, guid: 75c6a256b7af8f249afeed9bf689f7aa, type: 3}
-      propertyPath: attackSprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 0d217e85befe0574797bc9611c4fb2b0, type: 3}
-    - target: {fileID: 4642420183813526884, guid: 75c6a256b7af8f249afeed9bf689f7aa, type: 3}
-      propertyPath: defaultSprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 671b015bcfad3d74a911857c637080e3, type: 3}
-    - target: {fileID: 6512969539553520615, guid: 75c6a256b7af8f249afeed9bf689f7aa, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 671b015bcfad3d74a911857c637080e3, type: 3}
     - target: {fileID: 6911913426010689499, guid: 75c6a256b7af8f249afeed9bf689f7aa, type: 3}
       propertyPath: m_Name
       value: MonsterUITemplate

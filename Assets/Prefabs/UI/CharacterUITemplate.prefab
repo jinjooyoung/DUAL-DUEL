@@ -202,7 +202,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 855951602050502238, guid: cd9ec61be9000554fa1b1dc1c9711184, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 69b283a10347a354db97bff1f9628832, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -278,7 +278,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 3e70cf758f520fe4ea0021da76277715, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 3912ff58e8854c64689defe2f3890bc2, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -407,9 +407,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterExpression
   targetImage: {fileID: 816185329959473617}
-  defaultSprite: {fileID: 855951602050502238, guid: cd9ec61be9000554fa1b1dc1c9711184, type: 3}
-  hitSprite: {fileID: -619227376, guid: cd9ec61be9000554fa1b1dc1c9711184, type: 3}
-  attackSprite: {fileID: 120482465, guid: cd9ec61be9000554fa1b1dc1c9711184, type: 3}
+  defaultSprite: {fileID: 21300000, guid: 69b283a10347a354db97bff1f9628832, type: 3}
+  hitSprite: {fileID: 21300000, guid: b6d6eaeff3728da4b97697744dd1d43a, type: 3}
+  attackSprite: {fileID: 21300000, guid: b22268f3c300f854aacb3b24762ecdaa, type: 3}
   duration: 0.5
 --- !u!1001 &704980358960931449
 PrefabInstance:
@@ -502,6 +502,10 @@ PrefabInstance:
     - target: {fileID: 1995581106717099830, guid: c063b568a90170d4b9b74f2bc18385a4, type: 3}
       propertyPath: m_Name
       value: BuffIcon (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2284598639165507936, guid: c063b568a90170d4b9b74f2bc18385a4, type: 3}
+      propertyPath: statusType
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5872027926132077826, guid: c063b568a90170d4b9b74f2bc18385a4, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -629,6 +633,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BuffIcon (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 2284598639165507936, guid: c063b568a90170d4b9b74f2bc18385a4, type: 3}
+      propertyPath: statusType
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 5872027926132077826, guid: c063b568a90170d4b9b74f2bc18385a4, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 78
@@ -755,6 +763,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: BuffIcon (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 2284598639165507936, guid: c063b568a90170d4b9b74f2bc18385a4, type: 3}
+      propertyPath: statusType
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5872027926132077826, guid: c063b568a90170d4b9b74f2bc18385a4, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 78
@@ -880,6 +892,10 @@ PrefabInstance:
     - target: {fileID: 1995581106717099830, guid: c063b568a90170d4b9b74f2bc18385a4, type: 3}
       propertyPath: m_Name
       value: BuffIcon (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2284598639165507936, guid: c063b568a90170d4b9b74f2bc18385a4, type: 3}
+      propertyPath: statusType
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5872027926132077826, guid: c063b568a90170d4b9b74f2bc18385a4, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -1246,6 +1262,10 @@ PrefabInstance:
     - target: {fileID: 1995581106717099830, guid: c063b568a90170d4b9b74f2bc18385a4, type: 3}
       propertyPath: m_Name
       value: BuffIcon (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2284598639165507936, guid: c063b568a90170d4b9b74f2bc18385a4, type: 3}
+      propertyPath: statusType
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 5872027926132077826, guid: c063b568a90170d4b9b74f2bc18385a4, type: 3}
       propertyPath: m_AnchoredPosition.x
