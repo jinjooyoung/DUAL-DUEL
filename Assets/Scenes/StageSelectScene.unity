@@ -1758,7 +1758,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageManager
   mapWidth: 5
-  mapHeight: 18
+  mapHeight: 15
   currentChapter: 1
   scrollPos: {x: 0, y: 0, z: 0}
   currentNode:
